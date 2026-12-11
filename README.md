@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-  <img alt="James Phillip Sanders, Python developer and AI engineer, founder of VividLogic. EUR 400 a day, available now, remote on EU hours. Python, AI agents, MCP, AWS." src="assets/header-light.png" width="100%">
+  <img alt="James Phillip Sanders, Python developer and AI engineer, founder of VividLogic. EUR 150 a day, available now, remote on EU hours. Python, AI agents, MCP, AWS." src="assets/header-light.png" width="100%">
 </picture>
 
 I write Python services and the tooling that lets AI agents do real work safely: MCP servers, agent session control,
